@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 
 </div>
 
-Hello, nice to meet you! I'm training to be a member of the FRC team Bear Metal (2046) and currently know how to code in/use...
+Hello, nice to meet you! I'm training as a member of the FRC team Bear Metal (2046) and currently know how to code in/use...
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,py,html,css,js,git,github,vscode,idea,androidstudio,windows,apple,eclipse,mysql,firebase" alt="Tech Stack" />
